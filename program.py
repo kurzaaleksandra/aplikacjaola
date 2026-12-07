@@ -103,7 +103,9 @@ def create_santa_figure(
     ax.add_patch(patches.Rectangle((0, 0), 10, 10, facecolor=sky_color, zorder=0))
 
     if show_moon:
-        ax.add_patch(patches.Circle((1.6, 8.5), 0.95, facecolor="#fff3b0", alpha=0.15, zorder=1))
+        ax.add_patch(
+            patches.Circle((1.6, 8.5), 0.95, facecolor="#fff3b0", alpha=0.15, zorder=1)
+        )
         ax.add_patch(patches.Circle((1.6, 8.5), 0.62, facecolor="#fff3b0", zorder=1))
 
     # Śnieżne wzgórza
@@ -112,7 +114,9 @@ def create_santa_figure(
 
     # Geometryczna choinka
     if show_tree:
-        ax.add_patch(patches.Rectangle((1.52, 1.75), 0.36, 0.55, facecolor="#6f4e37", zorder=2))
+        ax.add_patch(
+            patches.Rectangle((1.52, 1.75), 0.36, 0.55, facecolor="#6f4e37", zorder=2)
+        )
         tree_tiers = [
             [(0.65, 2.25), (2.75, 2.25), (1.70, 3.70)],
             [(0.88, 3.25), (2.52, 3.25), (1.70, 4.60)],
@@ -158,7 +162,15 @@ def create_santa_figure(
     ]
     for cx, cy, w, h, angle, box_col, rib_col, z in gifts_layout[:gift_count]:
         draw_gift(
-            ax, cx=cx, cy=cy, w=w, h=h, angle=angle, box_color=box_col, ribbon_color=rib_col, zorder=z
+            ax,
+            cx=cx,
+            cy=cy,
+            w=w,
+            h=h,
+            angle=angle,
+            box_color=box_col,
+            ribbon_color=rib_col,
+            zorder=z,
         )
 
     ax.add_patch(
@@ -250,7 +262,9 @@ def create_santa_figure(
             zorder=3,
         )
     )
-    ax.add_patch(patches.Circle((3.34, 5.30), 0.20, facecolor="white", edgecolor="#e0e0e0", zorder=4))
+    ax.add_patch(
+        patches.Circle((3.34, 5.30), 0.20, facecolor="white", edgecolor="#e0e0e0", zorder=4)
+    )
     ax.add_patch(patches.Circle((3.14, 5.50), 0.23, facecolor="#2b9348", zorder=4))
 
     # Prawa ręka
@@ -263,15 +277,23 @@ def create_santa_figure(
             zorder=5,
         )
     )
-    ax.add_patch(patches.Circle((6.92, 3.93), 0.19, facecolor="white", edgecolor="#e0e0e0", zorder=6))
+    ax.add_patch(
+        patches.Circle((6.92, 3.93), 0.19, facecolor="white", edgecolor="#e0e0e0", zorder=6)
+    )
     ax.add_patch(patches.Circle((7.12, 3.90), 0.22, facecolor="#2b9348", zorder=7))
 
     # Głowa i twarz
     ax.add_patch(
-        patches.Circle((5.20, 5.45), 0.68, facecolor="#ffcdb2", edgecolor="#e5989b", linewidth=1, zorder=6)
+        patches.Circle(
+            (5.20, 5.45), 0.68, facecolor="#ffcdb2", edgecolor="#e5989b", linewidth=1, zorder=6
+        )
     )
-    ax.add_patch(patches.Circle((4.82, 5.34), 0.11, facecolor="#f4978e", alpha=0.7, zorder=8))
-    ax.add_patch(patches.Circle((5.58, 5.34), 0.11, facecolor="#f4978e", alpha=0.7, zorder=8))
+    ax.add_patch(
+        patches.Circle((4.82, 5.34), 0.11, facecolor="#f4978e", alpha=0.7, zorder=8)
+    )
+    ax.add_patch(
+        patches.Circle((5.58, 5.34), 0.11, facecolor="#f4978e", alpha=0.7, zorder=8)
+    )
     ax.add_patch(patches.Circle((4.95, 5.62), 0.07, facecolor="#1d1e22", zorder=9))
     ax.add_patch(patches.Circle((5.45, 5.62), 0.07, facecolor="#1d1e22", zorder=9))
     ax.add_patch(patches.Circle((4.97, 5.64), 0.025, facecolor="white", zorder=10))
@@ -280,7 +302,9 @@ def create_santa_figure(
 
     # Broda i wąsy
     beard_parts = [
-        patches.Ellipse((5.20, 4.65), 1.45, 1.25, facecolor="white", edgecolor="#e6e6e6", zorder=7),
+        patches.Ellipse(
+            (5.20, 4.65), 1.45, 1.25, facecolor="white", edgecolor="#e6e6e6", zorder=7
+        ),
         patches.Circle((4.62, 5.05), 0.34, facecolor="white", zorder=7),
         patches.Circle((5.78, 5.05), 0.34, facecolor="white", zorder=7),
         patches.Circle((4.85, 4.42), 0.36, facecolor="white", zorder=7),
@@ -291,10 +315,26 @@ def create_santa_figure(
         ax.add_patch(part)
 
     ax.add_patch(
-        patches.Ellipse((4.94, 5.15), 0.56, 0.22, angle=-15, facecolor="#f8f9fa", edgecolor="#dee2e6", zorder=9)
+        patches.Ellipse(
+            (4.94, 5.15),
+            0.56,
+            0.22,
+            angle=-15,
+            facecolor="#f8f9fa",
+            edgecolor="#dee2e6",
+            zorder=9,
+        )
     )
     ax.add_patch(
-        patches.Ellipse((5.46, 5.15), 0.56, 0.22, angle=15, facecolor="#f8f9fa", edgecolor="#dee2e6", zorder=9)
+        patches.Ellipse(
+            (5.46, 5.15),
+            0.56,
+            0.22,
+            angle=15,
+            facecolor="#f8f9fa",
+            edgecolor="#dee2e6",
+            zorder=9,
+        )
     )
 
     # Czapka Mikołaja
@@ -318,7 +358,9 @@ def create_santa_figure(
             zorder=10,
         )
     )
-    ax.add_patch(patches.Circle((6.38, 7.18), 0.22, facecolor="white", edgecolor="#e0e0e0", zorder=10))
+    ax.add_patch(
+        patches.Circle((6.38, 7.18), 0.22, facecolor="white", edgecolor="#e0e0e0", zorder=10)
+    )
 
     # 4. Płatki śniegu
     rng = np.random.default_rng(snow_seed)
@@ -326,7 +368,15 @@ def create_santa_figure(
         snow_x = rng.uniform(0.2, 9.8, snow_count)
         snow_y = rng.uniform(2.0, 9.8, snow_count)
         snow_sizes = rng.uniform(10, 45, snow_count)
-        ax.scatter(snow_x, snow_y, s=snow_sizes, color="white", alpha=0.65, edgecolors="none", zorder=11)
+        ax.scatter(
+            snow_x,
+            snow_y,
+            s=snow_sizes,
+            color="white",
+            alpha=0.65,
+            edgecolors="none",
+            zorder=11,
+        )
 
     if big_flakes_count > 0:
         base_big_flakes = [
@@ -360,7 +410,11 @@ def create_santa_figure(
 
 def main() -> None:
     """Uruchamia interfejs użytkownika Streamlit."""
-    st.set_page_config(page_title="Święty Mikołaj – Matplotlib", page_icon="🎅", layout="centered")
+    st.set_page_config(
+        page_title="Święty Mikołaj – Matplotlib",
+        page_icon="🎅",
+        layout="centered",
+    )
     st.title("🎅 Geometryczny Święty Mikołaj")
 
     with st.sidebar:
@@ -371,4 +425,67 @@ def main() -> None:
 
         st.divider()
         st.subheader("Prezenty i śnieg")
-        gift_count = st.slider("Liczba prezentów",
+        gift_count = st.slider(
+            "Liczba prezentów",
+            min_value=0,
+            max_value=8,
+            value=3,
+            step=1,
+        )
+        snow_count = st.slider(
+            "Liczba drobnych płatków śniegu",
+            min_value=0,
+            max_value=300,
+            value=75,
+            step=5,
+        )
+        big_flakes_count = st.slider(
+            "Liczba geometrycznych śnieżynek",
+            min_value=0,
+            max_value=25,
+            value=9,
+            step=1,
+        )
+        snow_seed = st.number_input(
+            "Układ śniegu (seed)",
+            min_value=0,
+            max_value=9999,
+            value=42,
+            step=1,
+        )
+
+        st.divider()
+        st.subheader("Elementy tła")
+        show_tree = st.checkbox("Choinka", value=True)
+        show_moon = st.checkbox("Księżyc", value=True)
+
+    fig = create_santa_figure(
+        coat_color=coat_color,
+        sack_color=sack_color,
+        sky_color=sky_color,
+        gift_count=gift_count,
+        snow_count=snow_count,
+        big_flakes_count=big_flakes_count,
+        snow_seed=int(snow_seed),
+        show_tree=show_tree,
+        show_moon=show_moon,
+    )
+
+    st.pyplot(fig)
+
+    img_buffer = io.BytesIO()
+    fig.savefig(img_buffer, format="png", dpi=200, bbox_inches="tight", pad_inches=0)
+    img_buffer.seek(0)
+    plt.close(fig)
+
+    st.download_button(
+        label="📥 Pobierz grafikę (PNG)",
+        data=img_buffer,
+        file_name="swiety_mikolaj.png",
+        mime="image/png",
+        use_container_width=True,
+    )
+
+
+if __name__ == "__main__":
+    main()
